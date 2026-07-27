@@ -16,7 +16,7 @@
     "axios": "1.18.1",
     "date-fns": "4.4.0",
     "react": "19.2.7",
-    "react-dom": "19.2.7",
+    "react-dom": "19.2.8",
     "recharts": "3.9.2"
   },
   "devDependencies": {
